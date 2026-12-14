@@ -101,28 +101,3 @@ In Jira **Backlog**, rename your existing **`TASK Sprint 1`** and click **Create
 | Task | Final bug bash & demo walkthrough verification across all 3 roles (Student/Instructor/Admin) | EPIC-6 | All (1–6) | 3 |
 
 ---
-
-## 4. Quick Jira Setup Checklist (For Your Current Screen)
-
-1. In `Timeline` Tab: Click **`+ Create`** to add `EPIC-1` through `EPIC-6`, then drag their bars (or set Start Date / Due Date in the right drawer) between **Dec 15** and **Dec 24**.
-
-
-2. In `Backlog` Tab:
-
-
-* Click **`Add dates`** next to `TASK Sprint 1` $\rightarrow$ Set **Dec 15, 2026 – Dec 17, 2026**.
-
-
-* Click **`Create sprint`** at the bottom right three times to create `TASK Sprint 2` (Dec 18–20), `TASK Sprint 3` (Dec 21–23), and `TASK Sprint 4` (Dec 24).
-
-
-
-
-3. **Add Work Items:** Use the inline **`+ Create`** bar inside each sprint, select the issue type (`Story` / `Task`), link the **Epic**, set **Story Points**, and assign each team member.
-
-
-4. **Start Sprint 1:** Once `TASK Sprint 1` items are added, click **`Start sprint`** to activate your **Board** view.
-
-
-
-Would you like a **CSV file** formatted for Jira's **Bulk Import** tool so you can upload all 30+ issues, story points, and epics in one click instead of typing them manually?
