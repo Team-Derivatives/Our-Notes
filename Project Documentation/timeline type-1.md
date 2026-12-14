@@ -180,10 +180,3 @@
  |
 
 ---
-
-## ৩. Jira-তে যেভাবে এন্ট্রি দেবেন (Naming Convention)
-
-Jira Backlog-এ প্রতিটি ফিচারের জন্য ২টি করে সাব-টাস্ক বা স্টোরি রাখলে ট্র্যাক করা সহজ হবে:
-
-* `[BE] M4: Build AI Quiz Generation API with Zod validation`
-* `[FE] M4: Build Generate Quiz with AI modal & draft review UI`
