@@ -1,6 +1,4 @@
-Here is the complete **10-Day Jira Sprint Plan & Timeline** tailored for your **`Team_Derivatives_Scholarly`** Jira workspace (`TASK` project), structured for **6 team members** from **Dec 15, 2026 to Dec 24, 2026**.
 
----
 
 ## 1. Team Role Allocation (6 Members)
 
